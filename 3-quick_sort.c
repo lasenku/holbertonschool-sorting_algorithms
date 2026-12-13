@@ -11,7 +11,7 @@ static void swap_print(int *array, size_t size, int *a, int *b)
 {
 	int tmp;
 
-	if (a == b)
+	if (*a == *b)
 		return;
 
 	tmp = *a;
